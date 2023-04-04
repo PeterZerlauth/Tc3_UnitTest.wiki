@@ -26,7 +26,7 @@ CASE fbTestsuite1.P_Testcase OF
 	// Testrun finished
 END_CASE
 ```
-## Execute Testrun
+## Run Tests
 ![grafik](https://user-images.githubusercontent.com/48495545/229607148-b2a38e3d-751d-4ac8-9b63-18ad2b5f0c4d.png)
 
 
