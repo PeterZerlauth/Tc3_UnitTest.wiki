@@ -1,2 +1,2 @@
-# Azure DevOps
+# Azure
 # Jenkins
